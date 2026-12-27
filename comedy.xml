@@ -6,7 +6,7 @@
     <atom:link href="https://jtk-projects.github.io/podcast-feeds/comedy.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <description>Curated improv and comedy episodes published from Podcast Catalog.</description>
-    <lastBuildDate>Sat, 26 Dec 2026 23:41:32 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:21:47 GMT</lastBuildDate>
     <itunes:block>yes</itunes:block>
     <itunes:author>Podcast Catalog</itunes:author>
     <itunes:subtitle>Personal comedy &amp; improv podcast queue</itunes:subtitle>
@@ -19,6 +19,34 @@
       <title>Curated Comedy</title>
       <link>https://jtk-projects.github.io/podcast-feeds/</link>
     </image>
+    <item>
+      <title>[CBB #477] Two Fingers Wide</title>
+      <description>Comedy Bang Bang
+
+Rock 'n' roll band American Football returns to join Scott and John Lennon as they play songs from their new self titled album on Comedy Bang! Bang! We also hear about John trying to develop a video game and how he's been spending his vacation. Later, a very wealthy woman by the name of Gwendolyn Speck stops by to tell us about her lifestyle and brings along Jonathan Woodley, her new special friend she met in Paris.This episode is brought to you by DirtyLemon (www.dirtylemon.com), Fusion's The A.V. Club, Lyft (www.lyft.com/bangbang), and Capterra (www.capterra.com/BANGBANG). Hosted on Acast. See acast.com/privacy for more information.</description>
+      <itunes:author>Comedy Bang Bang</itunes:author>
+      <itunes:summary>Comedy Bang Bang
+
+Rock 'n' roll band American Football returns to join Scott and John Lennon as they play songs from their new self titled album on Comedy Bang! Bang! We also hear about John trying to develop a video game and how he's been spending his vacation. Later, a very wealthy woman by the name of Gwendolyn Speck stops by to tell us about her lifestyle and brings along Jonathan Woodley, her new special friend she met in Paris.This episode is brought to you by DirtyLemon (www.dirtylemon.com), Fusion's The A.V. Club, Lyft (www.lyft.com/bangbang), and Capterra (www.capterra.com/BANGBANG). Hosted on Acast. See acast.com/privacy for more information.</itunes:summary>
+      <guid isPermaLink="false">comedy::20261227T002147Z::02::comedy-bang-bang::51482/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:21:47 GMT</pubDate>
+      <enclosure url="https://sphinx.acast.com/p/open/s/615286f12a2703001283124e/e/51482%2F/media.mp3" length="2" type="audio/mpeg"/>
+      <itunes:duration>1:31:33</itunes:duration>
+    </item>
+    <item>
+      <title>[CBB #463] 2016 Holiday Spectacular</title>
+      <description>Comedy Bang Bang
+
+Scott is having the holiday blues and has some old friends and new friends join him to cheer him up on this year's Holiday episode of Comedy Bang! Bang! Expect appearances by future CBB host Jason Mantzoukas, intern Gino Lambardo, John Lennon of The Beatles, The Smooth Criminal, The Time Keeper, Gary Urbansky and his brother Ron, Frosty the Snowman and many more. Eggnog Man.This episode is brought to you by Foot Cardigan ( www.footcardigan.com code: COMEDY), Dollar Shave Club ( www.dollarshaveclub.com/BANGBANG ), Leesa.com ( www.leesa.com/BANGBANG ), Soothe ( www.soothe.com code: CBB), and Omaha Steaks ( www.omahasteaks.com code: BANG). Hosted on Acast. See acast.com/privacy for more information.</description>
+      <itunes:author>Comedy Bang Bang</itunes:author>
+      <itunes:summary>Comedy Bang Bang
+
+Scott is having the holiday blues and has some old friends and new friends join him to cheer him up on this year's Holiday episode of Comedy Bang! Bang! Expect appearances by future CBB host Jason Mantzoukas, intern Gino Lambardo, John Lennon of The Beatles, The Smooth Criminal, The Time Keeper, Gary Urbansky and his brother Ron, Frosty the Snowman and many more. Eggnog Man.This episode is brought to you by Foot Cardigan ( www.footcardigan.com code: COMEDY), Dollar Shave Club ( www.dollarshaveclub.com/BANGBANG ), Leesa.com ( www.leesa.com/BANGBANG ), Soothe ( www.soothe.com code: CBB), and Omaha Steaks ( www.omahasteaks.com code: BANG). Hosted on Acast. See acast.com/privacy for more information.</itunes:summary>
+      <guid isPermaLink="false">comedy::20261227T002147Z::01::comedy-bang-bang::49576/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:20:47 GMT</pubDate>
+      <enclosure url="https://sphinx.acast.com/p/open/s/615286f12a2703001283124e/e/49576%2F/media.mp3" length="2" type="audio/mpeg"/>
+      <itunes:duration>2:30:25</itunes:duration>
+    </item>
     <item>
       <title>[CBB #444] Mind Your Please and Questions</title>
       <description>Comedy Bang Bang
