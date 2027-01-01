@@ -6,7 +6,7 @@
     <atom:link href="https://jtk-projects.github.io/podcast-feeds/topics.xml" rel="self" type="application/rss+xml"/>
     <language>en-us</language>
     <description>Curated topic and history episodes published from Podcast Catalog.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 18:12:53 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:37:21 GMT</lastBuildDate>
     <itunes:block>yes</itunes:block>
     <itunes:author>Podcast Catalog</itunes:author>
     <itunes:subtitle>Personal history, science &amp; deep-dive podcast queue</itunes:subtitle>
@@ -20,12 +20,54 @@
       <link>https://jtk-projects.github.io/podcast-feeds/</link>
     </image>
     <item>
+      <title>[Blowback #3] S1 Episode 3 - "Curveball"</title>
+      <description>Blowback
+
+September 11th gives America the perfect excuse to finish our hit job on Iraq. We put together the Bush administration's case for war — WMD and al-Qaeda — and take it apart piece by piece. Advertising Inquiries: https://redcircle.com/brandsPrivacy &amp; Opt-Out: https://redcircle.com/privacy Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
+      <itunes:author>Blowback</itunes:author>
+      <itunes:summary>Blowback
+
+September 11th gives America the perfect excuse to finish our hit job on Iraq. We put together the Bush administration's case for war — WMD and al-Qaeda — and take it apart piece by piece. Advertising Inquiries: https://redcircle.com/brandsPrivacy &amp; Opt-Out: https://redcircle.com/privacy Learn more about your ad choices. Visit megaphone.fm/adchoices</itunes:summary>
+      <guid isPermaLink="false">topics::20270101T183721Z::03::blowback::27f7cfad-41e8-4dbc-ac53-abe701102196</guid>
+      <pubDate>Fri, 01 Jan 2027 18:37:21 GMT</pubDate>
+      <enclosure url="https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/1672/traffic.megaphone.fm/ARML4064458538.mp3?updated=1763497930" length="59924390" type="audio/mpeg"/>
+      <itunes:duration>1:04:18</itunes:duration>
+    </item>
+    <item>
+      <title>[Blowback #2] S1 Episode 2 - "American Psycho"</title>
+      <description>Blowback
+
+Before George W. Bush, there was Daddy Bush and Bill Clinton, who killed thousands of Iraqis and pushed the country to the brink of famine. The Gulf War, brutal sanctions, and the End of History. Advertising Inquiries: https://redcircle.com/brandsPrivacy &amp; Opt-Out: https://redcircle.com/privacy Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
+      <itunes:author>Blowback</itunes:author>
+      <itunes:summary>Blowback
+
+Before George W. Bush, there was Daddy Bush and Bill Clinton, who killed thousands of Iraqis and pushed the country to the brink of famine. The Gulf War, brutal sanctions, and the End of History. Advertising Inquiries: https://redcircle.com/brandsPrivacy &amp; Opt-Out: https://redcircle.com/privacy Learn more about your ad choices. Visit megaphone.fm/adchoices</itunes:summary>
+      <guid isPermaLink="false">topics::20270101T183721Z::02::blowback::dd025cda-918b-4e31-a87d-abe200158223</guid>
+      <pubDate>Fri, 01 Jan 2027 18:36:21 GMT</pubDate>
+      <enclosure url="https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/1672/traffic.megaphone.fm/ARML7335523287.mp3?updated=1763497849" length="60213659" type="audio/mpeg"/>
+      <itunes:duration>1:04:36</itunes:duration>
+    </item>
+    <item>
+      <title>[Blowback #1] S1 Episode 1 - "Rosebud"</title>
+      <description>Blowback
+
+We trace the origins of America’s perverse relationship with Iraq, from the Cold War to the Iran-Iraq War in the 80s. Assassinations, coups, counter-coups, and the rise of Saddam. Advertising Inquiries: https://redcircle.com/brandsPrivacy &amp; Opt-Out: https://redcircle.com/privacy Learn more about your ad choices. Visit megaphone.fm/adchoices</description>
+      <itunes:author>Blowback</itunes:author>
+      <itunes:summary>Blowback
+
+We trace the origins of America’s perverse relationship with Iraq, from the Cold War to the Iran-Iraq War in the 80s. Assassinations, coups, counter-coups, and the rise of Saddam. Advertising Inquiries: https://redcircle.com/brandsPrivacy &amp; Opt-Out: https://redcircle.com/privacy Learn more about your ad choices. Visit megaphone.fm/adchoices</itunes:summary>
+      <guid isPermaLink="false">topics::20270101T183721Z::01::blowback::b1d47895-1f0c-4c31-8e01-abda015c3a82</guid>
+      <pubDate>Fri, 01 Jan 2027 18:35:21 GMT</pubDate>
+      <enclosure url="https://tracking.swap.fm/track/YfZO4tERxneauNcW9Fgn/mgln.ai/e/1672/traffic.megaphone.fm/ARML5557832521.mp3?updated=1763497569" length="57286193" type="audio/mpeg"/>
+      <itunes:duration>1:01:33</itunes:duration>
+    </item>
+    <item>
       <title>[WTYP #203] The Wreck of Amtrak 188</title>
-      <description>Well There's Your Problem
+      <description>Well There's Your Problem — Intro / news ends: ~23:57
 
 get out the vote for our boy josh shapiro! check out railnatter (and trainsatlantic): https://www.youtube.com/@GarethDennis https://www.youtube.com/@Trainsatlantic Our Patreon: https://www.patreon.com/wtyppod/ also NOVA HAS A PATREON: patreon.com/postoctobrist Send us stuff! our address: Well There's Your Podcasting Company PO Box 26929 Philadelphia, PA 19134 DO NOT SEND US LETTER BOMBS thanks in advance in the commercial: Local Forecast - Elevator Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 License http://creativecommons.org/licenses/by/3.0/</description>
       <itunes:author>Well There's Your Problem</itunes:author>
-      <itunes:summary>Well There's Your Problem
+      <itunes:summary>Well There's Your Problem — Intro / news ends: ~23:57
 
 get out the vote for our boy josh shapiro! check out railnatter (and trainsatlantic): https://www.youtube.com/@GarethDennis https://www.youtube.com/@Trainsatlantic Our Patreon: https://www.patreon.com/wtyppod/ also NOVA HAS A PATREON: patreon.com/postoctobrist Send us stuff! our address: Well There's Your Podcasting Company PO Box 26929 Philadelphia, PA 19134 DO NOT SEND US LETTER BOMBS thanks in advance in the commercial: Local Forecast - Elevator Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 License http://creativecommons.org/licenses/by/3.0/</itunes:summary>
       <guid isPermaLink="false">topics::20261222T181253Z::10::well-theres-your-problem::wtyppod.podbean.com/eb0d3175-6f88-3b67-9a84-4b8db21d28be</guid>
@@ -35,11 +77,11 @@ get out the vote for our boy josh shapiro! check out railnatter (and trainsatlan
     </item>
     <item>
       <title>[WTYP #202] USS Iowa Turret Explosion</title>
-      <description>Well There's Your Problem
+      <description>Well There's Your Problem — Intro / news ends: ~30:02
 
 this would never happen on a Trump-class battleship Support Traction: https://tractionpnw.org/ Our Patreon: https://www.patreon.com/wtyppod/ Send us stuff! our address: Well There's Your Podcasting Company PO Box 26929 Philadelphia, PA 19134 DO NOT SEND US LETTER BOMBS thanks in advance in the commercial: Local Forecast - Elevator Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 License http://creativecommons.org/licenses/by/3.0/</description>
       <itunes:author>Well There's Your Problem</itunes:author>
-      <itunes:summary>Well There's Your Problem
+      <itunes:summary>Well There's Your Problem — Intro / news ends: ~30:02
 
 this would never happen on a Trump-class battleship Support Traction: https://tractionpnw.org/ Our Patreon: https://www.patreon.com/wtyppod/ Send us stuff! our address: Well There's Your Podcasting Company PO Box 26929 Philadelphia, PA 19134 DO NOT SEND US LETTER BOMBS thanks in advance in the commercial: Local Forecast - Elevator Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 License http://creativecommons.org/licenses/by/3.0/</itunes:summary>
       <guid isPermaLink="false">topics::20261222T181253Z::09::well-theres-your-problem::wtyppod.podbean.com/75d93510-31b5-3921-9fd7-c67651d4df2c</guid>
@@ -49,11 +91,11 @@ this would never happen on a Trump-class battleship Support Traction: https://tr
     </item>
     <item>
       <title>[WTYP #201] Ycuá Bolaños Supermarket Explosion</title>
-      <description>Well There's Your Problem
+      <description>Well There's Your Problem — Intro / news ends: ~28:01
 
 today we show you a new and exciting thing to get irrationally worried about Our Patreon: https://www.patreon.com/wtyppod/ Send us stuff! our address: Well There's Your Podcasting Company PO Box 26929 Philadelphia, PA 19134 DO NOT SEND US LETTER BOMBS thanks in advance in the commercial: Local Forecast - Elevator Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 License http://creativecommons.org/licenses/by/3.0/</description>
       <itunes:author>Well There's Your Problem</itunes:author>
-      <itunes:summary>Well There's Your Problem
+      <itunes:summary>Well There's Your Problem — Intro / news ends: ~28:01
 
 today we show you a new and exciting thing to get irrationally worried about Our Patreon: https://www.patreon.com/wtyppod/ Send us stuff! our address: Well There's Your Podcasting Company PO Box 26929 Philadelphia, PA 19134 DO NOT SEND US LETTER BOMBS thanks in advance in the commercial: Local Forecast - Elevator Kevin MacLeod (incompetech.com) Licensed under Creative Commons: By Attribution 3.0 License http://creativecommons.org/licenses/by/3.0/</itunes:summary>
       <guid isPermaLink="false">topics::20261222T181253Z::08::well-theres-your-problem::wtyppod.podbean.com/81a3c7ab-35e2-3589-9bf7-fe36682cc199</guid>
